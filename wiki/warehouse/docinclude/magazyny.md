@@ -24,9 +24,9 @@ W pluginie używane są następujące typy magazynów:
 
 Tworzenie innych typów magazynów przebiega tak samo jak magazynu głównego.
 
-Typ magazynu "Do sprzedaży", określa z którego magazynu będzie w przyszłości prowadzona sprzedaż.
+Typ magazynu "Magazyn do sprzedaży" określa, z których magazynów może być prowadzona sprzedaż.
 
-Dla każdej firmy może istnieć tylko jeden magazyn główny i jeden magazyn sprzedaży. Magazyn główny może być jednocześnie magazynem do sprzedaży.
+Dla każdej firmy może istnieć tylko jeden magazyn główny, ale może istnieć wiele magazynów do sprzedaży. Magazyn główny może być jednocześnie magazynem do sprzedaży.
 
 "Magazyn zwykły" to taki, który nie jest główny, do sprzedaży ani wirtualny.
 
