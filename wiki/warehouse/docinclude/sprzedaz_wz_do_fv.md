@@ -18,7 +18,9 @@ Tworzenie faktury rozpoczynamy od uruchomienia, standardowo dostępnymi w LMS me
 
 Wybieramy klienta i zapisujemy nagłówek faktury poprzez kliknięcie 'zapisz' w części "Informacje główne".
 
-Uwaga: Jeśli nie zapiszemy nagłówka nie będzie można wybierać pozycji magazynowych. Dlaczego tak jest? Otóż, klient jest przypisany do konkretnej firmy, więc w momencie jego wybrania, system podejmuje decyzję o zasileniu listy produktów pozycjami z magazynu sprzedaży przynależnego do tej samej firmy, do której jest przypisany klient.
+Uwaga: Jeśli nie zapiszemy nagłówka nie będzie można wybierać pozycji magazynowych. Klient jest przypisany do konkretnej firmy, dlatego do wyboru dostępne są tylko magazyny tej firmy oznaczone jako "Magazyn do sprzedaży" ([Magazyny](magazyny.md)).
+
+Klikamy "Dodaj z magazynu". Jeżeli firma posiada tylko jeden magazyn do sprzedaży, system wybiera go automatycznie. Jeżeli posiada kilka takich magazynów, w polu "Znajdź produkt w magazynie" wybieramy właściwy magazyn. Wszystkie pozycje magazynowe na jednej fakturze muszą pochodzić z tego samego magazynu.
 
 Następnie przechodzimy do wybrania produktu z magazynu. Ponieważ jest to produkt z egzemplarzami nie podajemy ilości. Ilość zmienia się w zależności od ilości wybranych egzemplarzy.
 
